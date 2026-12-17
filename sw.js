@@ -1,5 +1,5 @@
 const prefix='thien-lam:'+self.registration.scope+':'
-const key=prefix+'v2-motion'
+const key=prefix+'v4-lam-vu'
 const files=['./','./index.html','./app.webmanifest','./icon.png']
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(key)
