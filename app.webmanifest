@@ -1,0 +1,5 @@
+{
+ "id":"./","start_url":"./","scope":"./","name":"Thiên Lam · Đảo Vân Ca","short_name":"Thiên Lam","lang":"vi",
+ "display":"standalone","orientation":"landscape","theme_color":"#173757","background_color":"#163958",
+ "icons":[{"src":"./icon.png","sizes":"512x512","type":"image/png","purpose":"any"}]
+}
